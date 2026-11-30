@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="按风格和用途浏览精选免费商用字体，选择后交给 AI 创作使用。">
+  <title>选一款好字 · free-font-skill</title>
+  <link rel="stylesheet" href="assets/preview.css">
+  <script src="assets/catalog.js" defer></script>
+  <script src="assets/preview.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#font-grid">跳到字体列表</a>
+  <header class="site-header shell">
+    <a class="brand" href="index.html" aria-label="返回字体预览首页"><span class="brand-mark" aria-hidden="true">字</span><span>dayuanlog<span class="brand-slash">/</span>free-font-skill</span></a>
+    <nav aria-label="主要导航"><a href="README.md">使用说明 <span aria-hidden="true">↗</span></a><a href="references/字体目录.md">字体目录 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy"><p class="eyebrow"><span></span> 为 AI 创作准备的字体库</p><h1 id="page-title">找一款<br>合适的字体<span class="title-dot">。</span></h1><p class="intro">按风格、气质和用途挑选。<br>选好后，交给 AI 用在下一次创作里。</p></div>
+      <div class="hero-notes"><div class="collection-count"><strong id="total-fonts">28</strong><span>款字体 · <span id="total-files">41</span> 个字重文件<br>每款一张真实预览</span></div><div class="hero-rule"></div><p>海报 · 图片 · 演示稿<br>文档 · 网页 · 视频</p><span class="small-note">好的表达，从字开始。</span></div>
+    </section>
+    <section class="font-browser" aria-label="浏览和筛选字体">
+      <div class="browser-toolbar"><div class="section-label"><h2>字体精选</h2><span id="result-count" aria-live="polite"></span></div><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 4.5 4.5"></path></svg><span class="sr-only">搜索字体名称、文件名或用途</span><input id="font-search" type="search" placeholder="搜索名称、风格或用途" autocomplete="off"></label></div>
+      <div id="category-filters" class="filters" role="group" aria-label="按字体风格筛选"></div>
+      <div id="font-grid" class="font-grid"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">字</span><h3>没有匹配的字体</h3><p>换一个关键词，或看看全部字体。</p><button id="reset-filters" class="button secondary">查看全部字体</button></div>
+      <div id="load-error" class="empty-state" hidden><h3>字体目录未加载</h3><p>请从完整的 Skill 文件夹打开本页。</p></div>
+      <noscript><p>请启用 JavaScript 浏览和选择字体，也可打开 <a href="references/字体目录.md">字体目录</a>。</p></noscript>
+    </section>
+    <footer class="page-footer"><div><strong>让文字，成为表达的一部分。</strong><p>每款字体的来源和具体使用范围，见对应字体说明。</p></div><a href="THIRD_PARTY_NOTICES.md">字体来源与许可 <span aria-hidden="true">↗</span></a><p id="pending-note" class="pending-note"></p></footer>
+  </main>
+  <aside id="selection-bar" class="selection-bar" aria-label="已选择的字体" hidden><div class="selection-summary"><strong>已选 <span id="selection-count">0</span> 个字重</strong><div id="selection-chips" class="selection-chips"></div></div><div class="selection-actions"><button id="clear-selection" class="text-button">清空</button><button id="export-selection" class="button secondary">导出选择</button><button id="copy-selection" class="button primary">复制给 AI <span aria-hidden="true">↗</span></button></div></aside>
+  <dialog id="font-dialog" class="font-dialog"><div class="dialog-header"><div><p class="eyebrow">字形与使用信息</p><h2 id="detail-title"></h2></div><button id="close-detail" class="close-button" aria-label="关闭字体详情">×</button></div><img id="detail-image" class="detail-image" alt=""><div class="detail-body"><div><p id="detail-description" class="detail-description"></p><label id="detail-weight-row" class="weight-picker detail-weight">使用字重<select id="detail-weight" aria-label="详情使用字重"></select></label><dl id="detail-metadata" class="detail-metadata"></dl><p id="detail-reading" class="detail-reading"></p></div><section class="license-panel" aria-label="使用范围"><h3 id="detail-license-title"></h3><p id="detail-license-summary"></p><dl id="detail-permissions"></dl></section></div><div class="dialog-footer"><div class="detail-links"><a id="detail-document" href="#" target="_blank" rel="noopener">完整字体说明 ↗</a><a id="detail-source" href="#" target="_blank" rel="noopener">原发布来源 ↗</a></div><button id="select-detail" class="button primary">选择字体</button></div></dialog>
+  <dialog id="copy-dialog" class="copy-dialog"><h2>把选择交给 AI</h2><p>复制以下内容，回到当前创作对话继续。</p><textarea id="copy-text" readonly aria-label="字体选择内容"></textarea><button id="close-copy" class="button primary">完成</button></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="application/json" id="selection-data">{"schema_version":1,"fonts":[]}</script>
+</body>
+</html>

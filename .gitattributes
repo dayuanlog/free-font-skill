@@ -1,0 +1,18 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.webp binary
+*.png binary
+*.pdf binary
+*.ttf binary
+*.otf binary
+font-resources/** -text
+free-font-development export-ignore
+free-font-development/** export-ignore
+dist export-ignore
+dist/** export-ignore
+链接处理.txt export-ignore
