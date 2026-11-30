@@ -1,13 +1,27 @@
 ---
 name: free-font-skill
+display_name: AI 创作精选免费字体库
+display_name_en: Curated Free Fonts for AI Creation
 description: 为海报、图片、演示稿、文档、网页和视频等 AI 创作选择免费商用字体；可主动打开字体预览页让用户选字，读取所选字体说明，按需获取单个字体并缓存后接入当前创作。
+description_zh: 为 Agent 精选免费可商用的中文与英文字体，支持预览选字、按需下载和缓存，用于视频、PPT、海报及更多创作。
+description_en: Discover curated Chinese and Latin fonts for commercial AI projects. Preview and choose fonts, then download and cache only the weights needed for videos, slides, posters, and more.
+version: "0.10.2"
+author: dayuanlog
+examples_zh:
+  - 为我的文化活动海报推荐合适的中文标题字体。
+  - 打开字体预览页，让我选择 PPT 的标题和正文字体。
+  - 下载 Birthstone，用于视频中的英文装饰标题。
+examples_en:
+  - Recommend a Chinese headline font for a cultural event poster.
+  - Open the font preview so I can choose fonts for my slides.
+  - Download Birthstone for a decorative English title in my video.
 metadata:
-  version: "0.10.0"
+  version: "0.10.2"
 ---
 
 # AI 创作精选免费字体库
 
-提供 31 款字体、44 个字重文件的索引和 31 张轻量字形预览，另有 3 个待文件资料条目。Skill 自身不包含 TTF／OTF，也不预先下载整库。字体风格与使用依据见[字体目录](references/字体目录.md)和对应说明；机器索引为 [fonts.json](references/fonts.json)。
+提供 31 款字体、44 个字重文件的索引和 31 张轻量字形预览，另有 3 个待文件资料条目。Skill 自身不包含 TTF／OTF，也不预先下载整库。字体风格与使用依据见[字体目录](references/%E5%AD%97%E4%BD%93%E7%9B%AE%E5%BD%95.md)和对应说明；机器索引为 [fonts.json](references/fonts.json)。
 
 ## 用户选择字体
 

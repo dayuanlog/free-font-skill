@@ -12,9 +12,9 @@
 
 | 字体与预览 | 字体与预览 |
 |---|---|
-| **[思源黑体](free-font-skill/references/fonts/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.md)**<br>清晰中性，适合 PPT、正文和字幕<br><br>[<img src="free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp" alt="思源黑体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp) | **[思源宋体](free-font-skill/references/fonts/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.md)**<br>典雅稳重，适合文化海报、文章和演示稿<br><br>[<img src="free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp" alt="思源宋体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp) |
-| **[漓雨手书](free-font-skill/references/fonts/LiyuShoushu.md)**<br>自然毛笔风格，适合文化标题和贺卡<br><br>[<img src="free-font-skill/assets/previews/LiyuShoushu.webp" alt="漓雨手书默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/LiyuShoushu.webp) | **[寒蝉全圆体](free-font-skill/references/fonts/%E5%AF%92%E8%9D%89%E5%85%A8%E5%9C%86%E4%BD%93.md)**<br>温和圆润，适合生活内容和界面短句<br><br>[<img src="free-font-skill/assets/previews/ChillRoundFRegular.webp" alt="寒蝉全圆体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/ChillRoundFRegular.webp) |
-| **[典迹悦动](free-font-skill/references/fonts/MonuYueDong-Bd2.md)**<br>力量与动感，适合赛事、促销和封面标题<br><br>[<img src="free-font-skill/assets/previews/MonuYueDong-Bd2.webp" alt="典迹悦动默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/MonuYueDong-Bd2.webp) | **[字制区喜脉体](free-font-skill/references/fonts/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.md)**<br>喜悦与潮流感，适合活动海报和品牌强调字<br><br>[<img src="free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp" alt="字制区喜脉体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp) |
+| **[思源黑体](free-font-skill/references/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.md)**<br>清晰中性，适合 PPT、正文和字幕<br><br>[<img src="free-font-skill/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp" alt="思源黑体默认字重的深浅组合预览" width="480">](free-font-skill/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp) | **[思源宋体](free-font-skill/references/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.md)**<br>典雅稳重，适合文化海报、文章和演示稿<br><br>[<img src="free-font-skill/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp" alt="思源宋体默认字重的深浅组合预览" width="480">](free-font-skill/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp) |
+| **[漓雨手书](free-font-skill/references/LiyuShoushu.md)**<br>自然毛笔风格，适合文化标题和贺卡<br><br>[<img src="free-font-skill/previews/LiyuShoushu.webp" alt="漓雨手书默认字重的深浅组合预览" width="480">](free-font-skill/previews/LiyuShoushu.webp) | **[寒蝉全圆体](free-font-skill/references/%E5%AF%92%E8%9D%89%E5%85%A8%E5%9C%86%E4%BD%93.md)**<br>温和圆润，适合生活内容和界面短句<br><br>[<img src="free-font-skill/previews/ChillRoundFRegular.webp" alt="寒蝉全圆体默认字重的深浅组合预览" width="480">](free-font-skill/previews/ChillRoundFRegular.webp) |
+| **[典迹悦动](free-font-skill/references/MonuYueDong-Bd2.md)**<br>力量与动感，适合赛事、促销和封面标题<br><br>[<img src="free-font-skill/previews/MonuYueDong-Bd2.webp" alt="典迹悦动默认字重的深浅组合预览" width="480">](free-font-skill/previews/MonuYueDong-Bd2.webp) | **[字制区喜脉体](free-font-skill/references/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.md)**<br>喜悦与潮流感，适合活动海报和品牌强调字<br><br>[<img src="free-font-skill/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp" alt="字制区喜脉体默认字重的深浅组合预览" width="480">](free-font-skill/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp) |
 
 [查看全部 31 款字体与预览 →](free-font-skill/README.md#字体图鉴)
 
@@ -67,7 +67,7 @@ font-resources/              与技能同级的字体资源
   licenses/                 完整许可、版权及作者声明附件
 ```
 
-另有 3 个已整理资料、待补文件的条目，见[完整字体目录](free-font-skill/references/字体目录.md)。
+另有 3 个已整理资料、待补文件的条目，见[完整字体目录](free-font-skill/references/%E5%AD%97%E4%BD%93%E7%9B%AE%E5%BD%95.md)。
 
 ## 字体来源与许可
 
