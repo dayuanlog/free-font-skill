@@ -5,7 +5,7 @@ metadata:
   version: "0.10.0"
 ---
 
-# AI 创作精选字体库
+# AI 创作精选免费字体库
 
 提供 31 款字体、44 个字重文件的索引和 31 张轻量字形预览，另有 3 个待文件资料条目。Skill 自身不包含 TTF／OTF，也不预先下载整库。字体风格与使用依据见[字体目录](references/字体目录.md)和对应说明；机器索引为 [fonts.json](references/fonts.json)。
 
