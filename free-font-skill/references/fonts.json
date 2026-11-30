@@ -84,7 +84,7 @@
           "coverage": "有效 Unicode 映射 10088 个，其中 CJK 汉字区映射 9293 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/851 GBai 马克笔体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/851%20GBai%20%E9%A9%AC%E5%85%8B%E7%AC%94%E4%BD%93.ttf"
         }
       ],
       "default_variant": "851-gbai-marker",
@@ -93,7 +93,7 @@
       ],
       "resource_path": "font-resources/fonts/851 GBai 马克笔体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -243,7 +243,7 @@
           "coverage": "有效 Unicode 映射 7579 个，其中 CJK 汉字区映射 6771 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/万事全兴体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E4%B8%87%E4%BA%8B%E5%85%A8%E5%85%B4%E4%BD%93.ttf"
         }
       ],
       "default_variant": "wsquanxing-regular",
@@ -252,7 +252,7 @@
       ],
       "resource_path": "font-resources/fonts/万事全兴体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -327,7 +327,7 @@
           "coverage": "有效 Unicode 映射 6617 个，其中 CJK 汉字区映射 6516 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/乡立方黑体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E4%B9%A1%E7%AB%8B%E6%96%B9%E9%BB%91%E4%BD%93.ttf"
         }
       ],
       "default_variant": "xianglifang-regular",
@@ -336,7 +336,7 @@
       ],
       "resource_path": "font-resources/fonts/乡立方黑体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -411,7 +411,7 @@
           "coverage": "有效 Unicode 映射 7180 个，其中 CJK 汉字区映射 6779 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/今年也要加油鸭.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E4%BB%8A%E5%B9%B4%E4%B9%9F%E8%A6%81%E5%8A%A0%E6%B2%B9%E9%B8%AD.ttf"
         }
       ],
       "default_variant": "sjjnyyjyy",
@@ -420,7 +420,7 @@
       ],
       "resource_path": "font-resources/fonts/今年也要加油鸭.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -807,7 +807,7 @@
           "coverage": "有效 Unicode 映射 7628 个，其中 CJK 汉字区映射 7390 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/南西油墨宋.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E5%8D%97%E8%A5%BF%E6%B2%B9%E5%A2%A8%E5%AE%8B.ttf"
         }
       ],
       "default_variant": "nanxiyoumosong-regualr",
@@ -816,7 +816,7 @@
       ],
       "resource_path": "font-resources/fonts/南西油墨宋.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -892,7 +892,7 @@
           "coverage": "有效 Unicode 映射 7094 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/字制区喜脉体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.ttf"
         }
       ],
       "default_variant": "ximaiti",
@@ -901,7 +901,7 @@
       ],
       "resource_path": "font-resources/fonts/字制区喜脉体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -1054,7 +1054,7 @@
           "coverage": "有效 Unicode 映射 6890 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/字库江湖古风体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E5%AD%97%E5%BA%93%E6%B1%9F%E6%B9%96%E5%8F%A4%E9%A3%8E%E4%BD%93.ttf"
         }
       ],
       "default_variant": "jianghugufeng",
@@ -1063,7 +1063,7 @@
       ],
       "resource_path": "font-resources/fonts/字库江湖古风体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -1699,7 +1699,7 @@
           "coverage": "有效 Unicode 映射 7026 个，其中 CJK 汉字区映射 6901 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/摇醒青年黑1.0-Regular.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%91%87%E9%86%92%E9%9D%92%E5%B9%B4%E9%BB%911.0-Regular.ttf"
         }
       ],
       "default_variant": "yaoxing-qingnianhei",
@@ -1708,7 +1708,7 @@
       ],
       "resource_path": "font-resources/fonts/摇醒青年黑1.0-Regular.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -1785,7 +1785,7 @@
           "coverage": "有效 Unicode 映射 7596 个，其中 CJK 汉字区映射 6776 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/文道潮黑.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%96%87%E9%81%93%E6%BD%AE%E9%BB%91.ttf"
         }
       ],
       "default_variant": "wdch",
@@ -1794,7 +1794,7 @@
       ],
       "resource_path": "font-resources/fonts/文道潮黑.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -1877,7 +1877,7 @@
           "coverage": "有效 Unicode 映射 32082 个，其中 CJK 汉字区映射 29963 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Bold",
           "resource_path": "font-resources/fonts/朝华标题A1.001.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%9C%9D%E5%8D%8E%E6%A0%87%E9%A2%98A1.001.ttf"
         }
       ],
       "default_variant": "zhaohuamina-bold",
@@ -1886,7 +1886,7 @@
       ],
       "resource_path": "font-resources/fonts/朝华标题A1.001.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -1969,7 +1969,7 @@
           "coverage": "有效 Unicode 映射 32045 个，其中 CJK 汉字区映射 29926 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Black",
           "resource_path": "font-resources/fonts/朝華標題B.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%9C%9D%E8%8F%AF%E6%A8%99%E9%A1%8CB.ttf"
         }
       ],
       "default_variant": "zhaohuaminb-black",
@@ -1978,7 +1978,7 @@
       ],
       "resource_path": "font-resources/fonts/朝華標題B.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2066,7 +2066,7 @@
           "coverage": "有效 Unicode 映射 7433 个，其中 CJK 汉字区映射 6768 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/武汉英雄体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%AD%A6%E6%B1%89%E8%8B%B1%E9%9B%84%E4%BD%93.ttf"
         }
       ],
       "default_variant": "wuhan-hero",
@@ -2075,7 +2075,7 @@
       ],
       "resource_path": "font-resources/fonts/武汉英雄体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2223,7 +2223,7 @@
           "coverage": "有效 Unicode 映射 6874 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/法华文楷标准版.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%B3%95%E5%8D%8E%E6%96%87%E6%A5%B7%E6%A0%87%E5%87%86%E7%89%88.ttf"
         }
       ],
       "default_variant": "fahwawenkai-standard",
@@ -2232,7 +2232,7 @@
       ],
       "resource_path": "font-resources/fonts/法华文楷标准版.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2303,7 +2303,7 @@
           "coverage": "有效 Unicode 映射 6959 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/QingFengShouShu-Regular.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/QingFengShouShu-Regular.ttf"
         }
       ],
       "default_variant": "qingfengshoushu-regular",
@@ -2312,7 +2312,7 @@
       ],
       "resource_path": "font-resources/fonts/QingFengShouShu-Regular.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2577,7 +2577,7 @@
           "coverage": "有效 Unicode 映射 6953 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/演示佛系体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E6%BC%94%E7%A4%BA%E4%BD%9B%E7%B3%BB%E4%BD%93.ttf"
         }
       ],
       "default_variant": "slidefu-regular",
@@ -2586,7 +2586,7 @@
       ],
       "resource_path": "font-resources/fonts/演示佛系体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2662,7 +2662,7 @@
           "coverage": "有效 Unicode 映射 6889 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/瑞美加张清平硬笔行书.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E7%91%9E%E7%BE%8E%E5%8A%A0%E5%BC%A0%E6%B8%85%E5%B9%B3%E7%A1%AC%E7%AC%94%E8%A1%8C%E4%B9%A6.ttf"
         }
       ],
       "default_variant": "ramega-zhangqingping-xingshu",
@@ -2671,7 +2671,7 @@
       ],
       "resource_path": "font-resources/fonts/瑞美加张清平硬笔行书.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
       }
     },
     {
@@ -2860,7 +2860,7 @@
           "coverage": "有效 Unicode 映射 7017 个，其中 CJK 汉字区映射 6763 个；按当前文件 cmap 实测，不等于不同字形数量",
           "style": "Regular",
           "resource_path": "font-resources/fonts/阿里妈妈刀隶体.ttf",
-          "download_url": null
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E9%98%BF%E9%87%8C%E5%A6%88%E5%A6%88%E5%88%80%E9%9A%B6%E4%BD%93.ttf"
         }
       ],
       "default_variant": "alimamadaoliti",
@@ -2869,14 +2869,321 @@
       ],
       "resource_path": "font-resources/fonts/阿里妈妈刀隶体.ttf",
       "download": {
-        "kind": "official_page"
+        "kind": "repository"
+      }
+    },
+    {
+      "id": "birthstone-regular",
+      "filename": "Birthstone-Regular.ttf",
+      "family": "Birthstone",
+      "postscript": [
+        "Birthstone-Regular"
+      ],
+      "version": "Version 1.013; ttfautohint (v1.8.3)",
+      "weight": 400,
+      "style": "Regular",
+      "font_bytes": 376328,
+      "resource_path": "font-resources/fonts/英文字体/Birthstone-Regular.ttf",
+      "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Birthstone-Regular.ttf",
+      "coverage": "有效 Unicode 映射 590 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。",
+      "name": "Birthstone",
+      "category": "英文连笔手写体",
+      "categories": [
+        "英文",
+        "手写"
+      ],
+      "tags": [
+        "优雅",
+        "轻盈",
+        "浪漫"
+      ],
+      "uses": "英文婚礼请柬、贺卡、品牌短句、海报副标题",
+      "reading": "适合英文短标题或点缀文字；小字号长正文另配清晰字体。本文件不含中文字形。",
+      "languages": [
+        "en"
+      ],
+      "character_sets": [
+        "Latin"
+      ],
+      "document": "references/fonts/Birthstone-Regular.md",
+      "preview": "assets/previews/Birthstone-Regular.webp",
+      "status": "indexed",
+      "license": {
+        "type": "OFL-1.1",
+        "redistributable": true,
+        "summary": "SIL OFL 1.1，允许设计商用、嵌入和按许可再分发；保留版权与许可全文，不单独售卖字体。",
+        "permissions": [
+          {
+            "action": "商业设计使用",
+            "scope": "按 SIL OFL 1.1 用于个人和企业的海报、视频、文档等创作。"
+          },
+          {
+            "action": "嵌入与再分发",
+            "scope": "可随软件或作品分发字体，保留版权及完整 OFL 原文，不单独售卖字体本身。"
+          },
+          {
+            "action": "修改与命名",
+            "scope": "衍生字体继续遵循 OFL；保留名称要求按原许可实际内容处理。"
+          }
+        ],
+        "sources": [
+          {
+            "label": "作者项目",
+            "url": "https://github.com/googlefonts/birthstone"
+          },
+          {
+            "label": "官方 OFL",
+            "url": "https://github.com/google/fonts/blob/main/ofl/birthstone/OFL.txt"
+          },
+          {
+            "label": "猫啃收录页",
+            "url": "https://www.maoken.com/english/29149.html"
+          }
+        ],
+        "resources": [
+          {
+            "path": "font-resources/fonts/英文字体/Birthstone-Regular-OFL.txt",
+            "bytes": 4487,
+            "url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Birthstone-Regular-OFL.txt"
+          }
+        ]
+      },
+      "homepage": "https://fonts.google.com/specimen/Birthstone",
+      "variants": [
+        {
+          "id": "birthstone-regular",
+          "filename": "Birthstone-Regular.ttf",
+          "family": "Birthstone",
+          "postscript": [
+            "Birthstone-Regular"
+          ],
+          "version": "Version 1.013; ttfautohint (v1.8.3)",
+          "weight": 400,
+          "style": "Regular",
+          "font_bytes": 376328,
+          "resource_path": "font-resources/fonts/英文字体/Birthstone-Regular.ttf",
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Birthstone-Regular.ttf",
+          "coverage": "有效 Unicode 映射 590 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。"
+        }
+      ],
+      "default_variant": "birthstone-regular",
+      "weights": [
+        400
+      ],
+      "download": {
+        "kind": "repository"
+      }
+    },
+    {
+      "id": "style-script-regular",
+      "filename": "StyleScript-Regular.ttf",
+      "family": "Style Script",
+      "postscript": [
+        "StyleScript-Regular"
+      ],
+      "version": "Version 1.010; ttfautohint (v1.8.3)",
+      "weight": 400,
+      "style": "Regular",
+      "font_bytes": 330588,
+      "resource_path": "font-resources/fonts/英文字体/StyleScript-Regular.ttf",
+      "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/StyleScript-Regular.ttf",
+      "coverage": "有效 Unicode 映射 481 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。",
+      "name": "Style Script",
+      "category": "英文复古连笔手写体",
+      "categories": [
+        "英文",
+        "手写"
+      ],
+      "tags": [
+        "复古",
+        "流畅",
+        "优雅"
+      ],
+      "uses": "英文复古海报、餐饮包装、品牌短句、活动请柬",
+      "reading": "适合中大字号短句；保持自然字距，避免过大字符间距破坏连笔。本文件不含中文字形。",
+      "languages": [
+        "en"
+      ],
+      "character_sets": [
+        "Latin"
+      ],
+      "document": "references/fonts/StyleScript-Regular.md",
+      "preview": "assets/previews/StyleScript-Regular.webp",
+      "status": "indexed",
+      "license": {
+        "type": "OFL-1.1",
+        "redistributable": true,
+        "summary": "SIL OFL 1.1，允许设计商用、嵌入和按许可再分发；保留版权与许可全文，不单独售卖字体。",
+        "permissions": [
+          {
+            "action": "商业设计使用",
+            "scope": "按 SIL OFL 1.1 用于个人和企业的海报、视频、文档等创作。"
+          },
+          {
+            "action": "嵌入与再分发",
+            "scope": "可随软件或作品分发字体，保留版权及完整 OFL 原文，不单独售卖字体本身。"
+          },
+          {
+            "action": "修改与命名",
+            "scope": "衍生字体继续遵循 OFL；保留名称要求按原许可实际内容处理。"
+          }
+        ],
+        "sources": [
+          {
+            "label": "作者项目",
+            "url": "https://github.com/googlefonts/style-script"
+          },
+          {
+            "label": "官方 OFL",
+            "url": "https://github.com/google/fonts/blob/main/ofl/stylescript/OFL.txt"
+          },
+          {
+            "label": "猫啃收录页",
+            "url": "https://www.maoken.com/english/26794.html"
+          }
+        ],
+        "resources": [
+          {
+            "path": "font-resources/fonts/英文字体/StyleScript-Regular-OFL.txt",
+            "bytes": 4491,
+            "url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/StyleScript-Regular-OFL.txt"
+          }
+        ]
+      },
+      "homepage": "https://fonts.google.com/specimen/Style+Script",
+      "variants": [
+        {
+          "id": "style-script-regular",
+          "filename": "StyleScript-Regular.ttf",
+          "family": "Style Script",
+          "postscript": [
+            "StyleScript-Regular"
+          ],
+          "version": "Version 1.010; ttfautohint (v1.8.3)",
+          "weight": 400,
+          "style": "Regular",
+          "font_bytes": 330588,
+          "resource_path": "font-resources/fonts/英文字体/StyleScript-Regular.ttf",
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/StyleScript-Regular.ttf",
+          "coverage": "有效 Unicode 映射 481 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。"
+        }
+      ],
+      "default_variant": "style-script-regular",
+      "weights": [
+        400
+      ],
+      "download": {
+        "kind": "repository"
+      }
+    },
+    {
+      "id": "sekuya-regular",
+      "filename": "Sekuya-Regular.ttf",
+      "family": "Sekuya",
+      "postscript": [
+        "Sekuya-Regular"
+      ],
+      "version": "Version 1.001; ttfautohint (v1.8.4.7-5d5b)",
+      "weight": 400,
+      "style": "Regular",
+      "font_bytes": 300268,
+      "resource_path": "font-resources/fonts/英文字体/Sekuya-Regular.ttf",
+      "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Sekuya-Regular.ttf",
+      "coverage": "有效 Unicode 映射 384 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。",
+      "name": "Sekuya",
+      "category": "英文全大写风格展示衬线体",
+      "categories": [
+        "英文",
+        "宋体",
+        "标题"
+      ],
+      "tags": [
+        "力量",
+        "奇幻",
+        "厚重"
+      ],
+      "uses": "英文游戏标题、奇幻海报、封面主标题、品牌展示字",
+      "reading": "外观粗壮但实际仅 Regular 400，不合成额外字重。本文件不含中文字形。",
+      "languages": [
+        "en"
+      ],
+      "character_sets": [
+        "Latin"
+      ],
+      "document": "references/fonts/Sekuya-Regular.md",
+      "preview": "assets/previews/Sekuya-Regular.webp",
+      "status": "indexed",
+      "license": {
+        "type": "OFL-1.1",
+        "redistributable": true,
+        "summary": "SIL OFL 1.1，允许设计商用、嵌入和按许可再分发；保留版权与许可全文，不单独售卖字体。",
+        "permissions": [
+          {
+            "action": "商业设计使用",
+            "scope": "按 SIL OFL 1.1 用于个人和企业的海报、视频、文档等创作。"
+          },
+          {
+            "action": "嵌入与再分发",
+            "scope": "可随软件或作品分发字体，保留版权及完整 OFL 原文，不单独售卖字体本身。"
+          },
+          {
+            "action": "修改与命名",
+            "scope": "衍生字体继续遵循 OFL；保留名称要求按原许可实际内容处理。"
+          }
+        ],
+        "sources": [
+          {
+            "label": "作者项目",
+            "url": "https://github.com/sekuyateam/SEKUYA"
+          },
+          {
+            "label": "官方 OFL",
+            "url": "https://github.com/google/fonts/blob/main/ofl/sekuya/OFL.txt"
+          },
+          {
+            "label": "猫啃收录页",
+            "url": "https://www.maoken.com/english/28814.html"
+          }
+        ],
+        "resources": [
+          {
+            "path": "font-resources/fonts/英文字体/Sekuya-Regular-OFL.txt",
+            "bytes": 4481,
+            "url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Sekuya-Regular-OFL.txt"
+          }
+        ]
+      },
+      "homepage": "https://github.com/sekuyateam/SEKUYA",
+      "variants": [
+        {
+          "id": "sekuya-regular",
+          "filename": "Sekuya-Regular.ttf",
+          "family": "Sekuya",
+          "postscript": [
+            "Sekuya-Regular"
+          ],
+          "version": "Version 1.001; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 400,
+          "style": "Regular",
+          "font_bytes": 300268,
+          "resource_path": "font-resources/fonts/英文字体/Sekuya-Regular.ttf",
+          "download_url": "https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Sekuya-Regular.ttf",
+          "coverage": "有效 Unicode 映射 384 个；ASCII 可打印字符 95 个均有映射，CJK 汉字映射 0 个；按当前文件 cmap 实测，不代表支持所有拉丁语种。"
+        }
+      ],
+      "default_variant": "sekuya-regular",
+      "weights": [
+        400
+      ],
+      "download": {
+        "kind": "repository"
       }
     }
   ],
   "statistics": {
-    "families": 28,
-    "files": 41,
-    "previews": 28,
+    "families": 31,
+    "files": 44,
+    "previews": 31,
     "pending": 3
   }
 }

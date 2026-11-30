@@ -34,7 +34,7 @@ def resource_url(data, relative):
 def download(data, relative, target, expected, validator=None):
     temporary = target.with_name(target.name + ".part")
     try:
-        request = urllib.request.Request(resource_url(data, relative), headers={"User-Agent": "free-font-skill/0.8"})
+        request = urllib.request.Request(resource_url(data, relative), headers={"User-Agent": "free-font-skill/0.10"})
         with urllib.request.urlopen(request, timeout=30) as response, temporary.open("wb") as output:
             total = 0
             while True:
@@ -110,8 +110,8 @@ def fetch(identifier, local_file=None, offline=False, weight=None):
                 origin = "local-repository"
             elif offline:
                 return {"status": "unavailable_offline", "id": font["id"], "reason": "本地资源与独立缓存中没有此字体；可提供已有文件。"}
-            elif font["license"]["redistributable"] is not True:
-                return manual(font, "本库未镜像此字体；请使用原作者入口或用户已有文件，商用范围见字体说明。")
+            elif font["download"]["kind"] != "repository":
+                return manual(font, "本条尚未提供仓库资源，请使用登记的原发布入口。")
             else:
                 origin = "mirror" if os.environ.get("FONT_MIRROR") else "github"
                 download(data, font["resource_path"], target, font["font_bytes"], lambda path: validate_font(path, font))
@@ -126,10 +126,12 @@ def fetch(identifier, local_file=None, offline=False, weight=None):
                     temporary.unlink(missing_ok=True)
         license_files = licenses(data, font, cache, offline)
     except urllib.error.HTTPError as error:
-        return manual(font, "仓库资源或随附许可暂不可用（HTTP " + str(error.code) + "）。首次提交并推送 main 后地址才会生效；当前可从原发布入口获取。")
+        return manual(font, "仓库资源或随附许可暂不可用（HTTP " + str(error.code) + "）。请检查该文件是否已同步到仓库；当前可从原发布入口获取。")
     return {"status": "ready", "id": font["id"], "family_id": font["family_id"], "name": font["name"],
             "path": str(target.resolve()), "weight": font["weight"], "style": font["style"],
-            "version": font["version"], "source": origin, "license_files": license_files}
+            "version": font["version"], "source": origin, "license_files": license_files,
+            "document": font["document"], "license_type": font["license"]["type"],
+            "license_summary": font["license"]["summary"]}
 
 
 def main():

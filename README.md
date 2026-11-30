@@ -4,7 +4,7 @@
 
 **做 PPT、海报、图片或动画视频时，一款合适的字体，能让作品更有气质。**
 
-**我们精选了一批免费可商用的中文字体，整理好字形预览、风格、用途和授权来源，让你的 Agent 根据创作需求选字，按需获取，并用到作品里。**
+**我们精选了一批免费可商用的字体，以中文为主，并补充英文字体，整理好字形预览、风格、用途和授权来源，让你的 Agent 根据创作需求选字，按需获取，并用到作品里。**
 
 [查看全部字体预览](free-font-skill/README.md#字体图鉴) · [字体预览与选择页](free-font-skill/index.html) · [复制给 Agent](#复制给-agent) · [Skill 使用说明](free-font-skill/SKILL.md)
 
@@ -16,7 +16,7 @@
 | **[漓雨手书](free-font-skill/references/fonts/LiyuShoushu.md)**<br>自然毛笔风格，适合文化标题和贺卡<br><br>[<img src="free-font-skill/assets/previews/LiyuShoushu.webp" alt="漓雨手书默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/LiyuShoushu.webp) | **[寒蝉全圆体](free-font-skill/references/fonts/%E5%AF%92%E8%9D%89%E5%85%A8%E5%9C%86%E4%BD%93.md)**<br>温和圆润，适合生活内容和界面短句<br><br>[<img src="free-font-skill/assets/previews/ChillRoundFRegular.webp" alt="寒蝉全圆体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/ChillRoundFRegular.webp) |
 | **[典迹悦动](free-font-skill/references/fonts/MonuYueDong-Bd2.md)**<br>力量与动感，适合赛事、促销和封面标题<br><br>[<img src="free-font-skill/assets/previews/MonuYueDong-Bd2.webp" alt="典迹悦动默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/MonuYueDong-Bd2.webp) | **[字制区喜脉体](free-font-skill/references/fonts/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.md)**<br>喜悦与潮流感，适合活动海报和品牌强调字<br><br>[<img src="free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp" alt="字制区喜脉体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp) |
 
-[查看全部 28 款字体与预览 →](free-font-skill/README.md#字体图鉴)
+[查看全部 31 款字体与预览 →](free-font-skill/README.md#字体图鉴)
 
 想自己挑选？下载项目后打开 [字体预览与选择页](free-font-skill/index.html)，可以搜索、按风格筛选、选择字重和多选，再把结果复制给 Agent。同一系列只展示一张默认字重预览，实际获取按所选字重执行。在 GitHub 文件页点击 HTML 会看到源码；下载后双击 `free-font-skill/index.html` 即可使用，也可以让 Agent 帮你打开。
 
@@ -41,7 +41,7 @@ https://github.com/dayuanlog/free-font-skill/blob/main/free-font-skill/SKILL.md
 - **使用完整项目**：下载或克隆仓库，把 `free-font-skill/` 作为 Skill 使用，保留同级 `font-resources/`。脚本优先复用已有资源，无需重复下载。
 - **只安装 Skill**：把 `free-font-skill/` 安装到 Agent 支持的技能目录，或将其轻量技能 ZIP 上传到技能商店。选定字体后，脚本按索引从本仓库按需获取一个字重及随附许可，缓存保存在技能目录之外。
 
-技能包只包含说明、索引、脚本、选字页面和轻量预览，不包含字体二进制、完整许可附件或开发资料。仅明确允许再分发的原字体进入仓库资源区，其他字体保留预览、说明和原发布入口，也可使用用户已有的文件。
+技能包只包含说明、索引、脚本、选字页面和轻量预览，不包含字体二进制、完整许可附件或开发资料。已收录的 31 款字体、44 个字重文件均在仓库资源区，选定后可以按需获取。各字体仍遵循自己的许可与声明，仓库提供文件不改变其原有使用条件。
 
 命令相对已安装的 Skill 目录执行，Python 3.9 及以上，无第三方运行依赖：
 
@@ -63,7 +63,7 @@ free-font-skill/             可独立安装的轻量技能
   scripts/                  查询、按需获取、打开预览
   assets/                   轻量预览图与页面代码
 font-resources/              与技能同级的字体资源
-  fonts/                    可再分发原字体，系列可保留子目录
+  fonts/                    已收录原字体，系列可保留子目录
   licenses/                 完整许可、版权及作者声明附件
 ```
 

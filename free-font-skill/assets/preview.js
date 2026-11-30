@@ -95,7 +95,7 @@
   $('total-files').textContent = fonts.reduce((sum,font)=>sum+font.variants.length,0);
   const pending = data.fonts.filter(font => font.status === 'pending');
   $('pending-note').textContent = pending.length ? '另有 ' + pending.length + ' 个资料条目等待文件：' + pending.map(font => font.name).join('、') + '。' : '';
-  $('category-filters').innerHTML = ['全部','黑体','宋体','手写','书法','标题','圆体'].map(label => `<button class="filter" data-category="${label}" aria-pressed="${label==='全部'}">${label}</button>`).join('');
+  $('category-filters').innerHTML = ['全部','黑体','宋体','手写','书法','标题','圆体','英文'].map(label => `<button class="filter" data-category="${label}" aria-pressed="${label==='全部'}">${label}</button>`).join('');
   $('category-filters').addEventListener('click',event => { const button=event.target.closest('[data-category]');if(button){category=button.dataset.category;render();} });
   $('font-search').addEventListener('input',event => { query=event.target.value.trim();render(); });
   $('reset-filters').addEventListener('click',() => { category='全部';query='';$('font-search').value='';render(); });

@@ -1,8 +1,8 @@
 # dayuanlog/free-font-skill
 
-供 AI 创作使用的精选免费商用字体库。按字形、气质和用途选字体，查看真实预览，再读取对应说明取得字体文件和使用依据，适用于海报、图片、网页、演示稿、文档与视频等创作。
+供 AI 创作使用的精选免费商用字体库，以中文为主，并补充英文字体。按字形、气质和用途选字体，查看真实预览，再读取对应说明取得字体文件和使用依据，适用于海报、图片、网页、演示稿、文档与视频等创作。
 
-当前已整理 **28 款字体、41 个字重文件及 28 张预览图**，另有 **3 个待文件资料条目**。每款保留其标准许可证或免费商用声明来源，基础信息与具体使用条件记录在独立字体说明中。
+当前已整理 **31 款字体、44 个字重文件及 31 张预览图**，另有 **3 个待文件资料条目**。每款保留其标准许可证或免费商用声明来源，基础信息与具体使用条件记录在独立字体说明中。
 
 [打开预览与选字页面](index.html) · [AI 使用入口](SKILL.md) · [完整字体目录](references/字体目录.md) · [字体获取与接入](references/font-usage.md)
 
@@ -10,7 +10,7 @@
 
 将本目录作为 `free-font-skill` 安装到所用 AI 工具的 Skill 目录，读取 [SKILL.md](SKILL.md)。技能包只保留索引、脚本和轻量预览，不包含字体文件；具体字体在选定后复用同级 `font-resources/`，或从 `dayuanlog/free-font-skill/main/font-resources/` 按需下载并缓存；随附完整许可从资源区一同获取。
 
-需要自己选字时，Agent 主动打开 [index.html](index.html)。也可运行 `python scripts/open_preview.py`，搜索、筛选和多选后点击“复制给 AI”，或让 Agent 直接读取页面的选择结果。
+需要自己选字时，Agent 主动打开 [index.html](index.html)。也可运行 `python scripts/open_preview.py`，搜索、筛选（含英文）和多选后点击“复制给 AI”，或让 Agent 直接读取页面的选择结果。
 
 例如：
 
@@ -38,6 +38,8 @@
 | **[游趣体](references/fonts/ChildFunSans.md)**<br>直线笔画童趣字体 · 可爱、调皮、田园<br>预览 Regular / 400 · v1.310<br>适合：趣味标题、贺卡、少量配文<br><br>[<img src="assets/previews/ChildFunSans.webp" alt="游趣体深浅组合预览" width="480">](assets/previews/ChildFunSans.webp) | **[漓雨手书](references/fonts/LiyuShoushu.md)**<br>毛笔楷书手写体 · 文雅、自然、传统<br>预览 Regular / 400 · v0.107<br>适合：文化标题、短段文字、贺卡<br><br>[<img src="assets/previews/LiyuShoushu.webp" alt="漓雨手书深浅组合预览" width="480">](assets/previews/LiyuShoushu.webp) |
 | **[演示佛系体](references/fonts/%E6%BC%94%E7%A4%BA%E4%BD%9B%E7%B3%BB%E4%BD%93.md)**<br>篆意书写美术字体 · 从容、古雅、随性<br>预览 Regular / 400 · v1.000<br>适合：主标题、引言、少量强调短句<br><br>[<img src="assets/previews/%E6%BC%94%E7%A4%BA%E4%BD%9B%E7%B3%BB%E4%BD%93.webp" alt="演示佛系体深浅组合预览" width="480">](assets/previews/%E6%BC%94%E7%A4%BA%E4%BD%9B%E7%B3%BB%E4%BD%93.webp) | **[瑞美加张清平硬笔行书](references/fonts/%E7%91%9E%E7%BE%8E%E5%8A%A0%E5%BC%A0%E6%B8%85%E5%B9%B3%E7%A1%AC%E7%AC%94%E8%A1%8C%E4%B9%A6.md)**<br>硬笔行书 · 自然、文艺、亲切<br>预览 Regular / 400 · v1.1<br>适合：短标题、题记、手写短文<br><br>[<img src="assets/previews/%E7%91%9E%E7%BE%8E%E5%8A%A0%E5%BC%A0%E6%B8%85%E5%B9%B3%E7%A1%AC%E7%AC%94%E8%A1%8C%E4%B9%A6.webp" alt="瑞美加张清平硬笔行书深浅组合预览" width="480">](assets/previews/%E7%91%9E%E7%BE%8E%E5%8A%A0%E5%BC%A0%E6%B8%85%E5%B9%B3%E7%A1%AC%E7%AC%94%E8%A1%8C%E4%B9%A6.webp) |
 | **[芝士奶盖乌龙宋](references/fonts/CheeseFoamOolongSong-Bold.md)**<br>展示宋体／圆润美术字体 · 松弛、甜美、书卷气<br>预览 Bold / 700 · v0.103<br>适合：包装主标题、菜单标题、杯贴、封面<br><br>[<img src="assets/previews/CheeseFoamOolongSong-Bold.webp" alt="芝士奶盖乌龙宋深浅组合预览" width="480">](assets/previews/CheeseFoamOolongSong-Bold.webp) | **[阿里妈妈刀隶体](references/fonts/%E9%98%BF%E9%87%8C%E5%A6%88%E5%A6%88%E5%88%80%E9%9A%B6%E4%BD%93.md)**<br>刀刻隶书变体 · 坚实、朴茂、锋芒、文化<br>预览 Regular / 400 · v1.000<br>适合：主标题、封面、短标语<br><br>[<img src="assets/previews/%E9%98%BF%E9%87%8C%E5%A6%88%E5%A6%88%E5%88%80%E9%9A%B6%E4%BD%93.webp" alt="阿里妈妈刀隶体深浅组合预览" width="480">](assets/previews/%E9%98%BF%E9%87%8C%E5%A6%88%E5%A6%88%E5%88%80%E9%9A%B6%E4%BD%93.webp) |
+| **[Birthstone](references/fonts/Birthstone-Regular.md)**<br>英文连笔手写体 · 优雅、轻盈、浪漫<br>预览 Regular / 400 · v1.013<br>适合：英文婚礼请柬、贺卡、品牌短句、海报副标题<br><br>[<img src="assets/previews/Birthstone-Regular.webp" alt="Birthstone深浅组合预览" width="480">](assets/previews/Birthstone-Regular.webp) | **[Style Script](references/fonts/StyleScript-Regular.md)**<br>英文复古连笔手写体 · 复古、流畅、优雅<br>预览 Regular / 400 · v1.010<br>适合：英文复古海报、餐饮包装、品牌短句、活动请柬<br><br>[<img src="assets/previews/StyleScript-Regular.webp" alt="Style Script深浅组合预览" width="480">](assets/previews/StyleScript-Regular.webp) |
+| **[Sekuya](references/fonts/Sekuya-Regular.md)**<br>英文全大写风格展示衬线体 · 力量、奇幻、厚重<br>预览 Regular / 400 · v1.001<br>适合：英文游戏标题、奇幻海报、封面主标题、品牌展示字<br><br>[<img src="assets/previews/Sekuya-Regular.webp" alt="Sekuya深浅组合预览" width="480">](assets/previews/Sekuya-Regular.webp) |  |
 
 <!-- FONT_GALLERY_END -->
 

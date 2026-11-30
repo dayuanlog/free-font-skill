@@ -55,8 +55,8 @@ SIL Open Font License 1.1。[版权与许可文本](https://raw.githubuserconten
 | 使用提示 | 按上方本字体声明接入，具体授权条件随字体保留 |
 | 预览 | [深浅组合预览](../../assets/previews/ChillRoundFRegular.webp) |
 
+预览规则更新：与 Regular 共用常规字重样张，图片不代表 Bold 700 字形；使用 Bold 时读取本文件实际字重。
+
 ## 按需获取状态
 
-字体 ID：`chillroundfbold`。Skill 包不包含 TTF／OTF 文件，实际文件准备到独立缓存。本条具有已核对的 OFL 再分发依据，仓库资源尚未首次提交时不伪称下载可用；可复用同级本地文件或原作者入口。
-
-预览规则更新：与 Regular 共用常规字重样张，图片不代表 Bold 700 字形；使用 Bold 时读取本文件实际字重。
+字体 ID：`chillroundfbold`。Skill 包不包含字体二进制；原字体位于同级 font-resources/，独立安装后可从本仓库按需下载到缓存。具体许可和使用限制仍按上文原声明处理，原作者入口作为来源和备用获取记录保留。

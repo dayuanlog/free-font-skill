@@ -2,12 +2,12 @@
 name: free-font-skill
 description: 为海报、图片、演示稿、文档、网页和视频等 AI 创作选择免费商用字体；可主动打开字体预览页让用户选字，读取所选字体说明，按需获取单个字体并缓存后接入当前创作。
 metadata:
-  version: "0.8.0"
+  version: "0.10.0"
 ---
 
 # AI 创作精选字体库
 
-提供 28 款字体、41 个字重文件的索引和 28 张轻量字形预览，另有 3 个待文件资料条目。Skill 自身不包含 TTF／OTF，也不预先下载整库。字体风格与使用依据见[字体目录](references/字体目录.md)和对应说明；机器索引为 [fonts.json](references/fonts.json)。
+提供 31 款字体、44 个字重文件的索引和 31 张轻量字形预览，另有 3 个待文件资料条目。Skill 自身不包含 TTF／OTF，也不预先下载整库。字体风格与使用依据见[字体目录](references/字体目录.md)和对应说明；机器索引为 [fonts.json](references/fonts.json)。
 
 ## 用户选择字体
 
@@ -28,15 +28,18 @@ python scripts/open_preview.py
 ```text
 python scripts/list_fonts.py --style 圆体
 python scripts/list_fonts.py --query 文化
+python scripts/list_fonts.py --style 英文
 python scripts/list_fonts.py --query 思源 --variants --json
 python scripts/list_fonts.py --query 寒蝉 --weight 700 --json
 ```
+
+英文文案可用“英文”筛选，或查询 Birthstone、Style Script、Sekuya。这三款不含中文字形，只用于英文内容或搭配中文字体，不替代中文正文。
 
 用“字形特征＋气质＋适用场景”匹配需求，例如漓雨手书适合自然毛笔风格的文化标题，典迹悦动适合动感赛事标题。用实际名称、文件名或 ID 精确区分版本和字重；不把未收录的字体或另一款替代字体说成用户指定字体。
 
 ## 按需准备一个字体
 
-先复用独立缓存、用户提供或完整仓库中同级 `font-resources/` 的同款文件。独立安装 Skill 时，脚本根据机器索引中的真实仓库路径按需下载一个字重及随附许可。系列 ID 未指定字重时使用默认字重，具体字重 ID 可直接获取对应文件。选定 ID 后执行：
+先复用独立缓存、用户提供或完整仓库中同级 `font-resources/` 的同款文件。31 款已收录字体的 44 个字重文件均配置为本仓库资源。独立安装 Skill 时，脚本根据机器索引中的真实仓库路径按需下载一个字重及随附许可。系列 ID 未指定字重时使用默认字重，具体字重 ID 可直接获取对应文件。选定 ID 后执行：
 
 ```text
 python scripts/fetch_font.py <字体ID> --json
@@ -44,7 +47,7 @@ python scripts/fetch_font.py source-han-sans-cn --weight 700 --json
 ```
 
 - `status: ready`：使用返回的绝对 `path` 和实际字重，连同随附许可交给当前创作工具。
-- `status: official_page`：本库没有镜像或资源尚未发布，打开返回的官方入口按实际页面获取。需要用户登录或同意时再交接；不改从不明镜像下载。
+- `status: official_page`：尚未登记文件或仓库资源暂不可用，打开返回的官方入口按实际页面获取。需要用户登录或同意时再交接；不改从不明镜像下载。
 - `status: unavailable_offline` 或网络错误：先找用户已有的同款文件；仍不可用时告知具体情况。可提出实际可用的系统字体替代，使用时明确替代字体名称，不假装已取得原字体。
 
 用户已提供文件时，可核对并放入独立缓存：
@@ -57,6 +60,6 @@ python scripts/fetch_font.py <字体ID> --local-file <实际字体路径> --json
 
 ## 使用依据与接入
 
-作者公开商用声明、作者授权首发和标准许可证都可作为相应用途依据，不强制所有字体采用 OFL 或另附授权书。商业设计、嵌入、修改与字体文件再分发分别查看具体说明；索引中 `redistributable: true` 才提供本项目资源镜像，`false` 或 `null` 使用官方入口。
+作者公开商用声明、作者授权首发和标准许可证都可作为相应用途依据，不强制所有字体采用 OFL 或另附授权书。商业设计、嵌入、修改与字体文件再分发分别查看具体说明；是否从本仓库获取由索引的 download.kind 决定，当前已收录条目均为 repository；许可字段单独记录原始授权结论，不能把资源可下载解释为允许修改、嵌入或再次分发。
 
 将实际文件路径、字重和简短选用理由交给当前任务并继续创作。需要缓存细节、缺字或格式适配时读[字体获取与接入](references/font-usage.md)。默认不全局安装、不改名伪装字体，也不静默生成子集。自有代码和文档为 [MIT](LICENSE)，各字体遵循其各自[许可与声明](THIRD_PARTY_NOTICES.md)。

@@ -13,6 +13,8 @@
 !/font-resources/licenses/
 !/font-resources/fonts/思源宋体/
 !/font-resources/fonts/思源黑体/
+!/font-resources/fonts/英文字体/
+!/font-resources/fonts/851 GBai 马克笔体.ttf
 !/font-resources/fonts/CheeseFoamOolongSong-Bold.ttf
 !/font-resources/fonts/ChildFunSans.ttf
 !/font-resources/fonts/ChillRoundFBold.ttf
@@ -20,8 +22,15 @@
 !/font-resources/fonts/KaitouYokokuGothic.ttf
 !/font-resources/fonts/LiyuShoushu.ttf
 !/font-resources/fonts/MonuYueDong-Bd2.ttf
+!/font-resources/fonts/QingFengShouShu-Regular.ttf
+!/font-resources/fonts/万事全兴体.ttf
+!/font-resources/fonts/乡立方黑体.ttf
+!/font-resources/fonts/今年也要加油鸭.ttf
 !/font-resources/fonts/卓特悦动黑.ttf
 !/font-resources/fonts/卓特自由体.ttf
+!/font-resources/fonts/南西油墨宋.ttf
+!/font-resources/fonts/字制区喜脉体.ttf
+!/font-resources/fonts/字库江湖古风体.ttf
 !/font-resources/fonts/思源宋体/LICENSE.txt
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-Bold.otf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-ExtraLight.otf
@@ -38,7 +47,22 @@
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Medium#1.otf
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Normal#1.otf
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Regular#1.otf
+!/font-resources/fonts/摇醒青年黑1.0-Regular.ttf
+!/font-resources/fonts/文道潮黑.ttf
+!/font-resources/fonts/朝华标题A1.001.ttf
+!/font-resources/fonts/朝華標題B.ttf
+!/font-resources/fonts/武汉英雄体.ttf
 !/font-resources/fonts/江城解星体V1.3.ttf
+!/font-resources/fonts/法华文楷标准版.ttf
+!/font-resources/fonts/演示佛系体.ttf
+!/font-resources/fonts/瑞美加张清平硬笔行书.ttf
+!/font-resources/fonts/英文字体/Birthstone-Regular-OFL.txt
+!/font-resources/fonts/英文字体/Birthstone-Regular.ttf
+!/font-resources/fonts/英文字体/Sekuya-Regular-OFL.txt
+!/font-resources/fonts/英文字体/Sekuya-Regular.ttf
+!/font-resources/fonts/英文字体/StyleScript-Regular-OFL.txt
+!/font-resources/fonts/英文字体/StyleScript-Regular.ttf
+!/font-resources/fonts/阿里妈妈刀隶体.ttf
 !/font-resources/licenses/CheeseFoamOolongSong-Bold-OFL.txt
 !/font-resources/licenses/ChildFunSans-OFL.txt
 !/font-resources/licenses/ChillRound-LICENSE.txt
