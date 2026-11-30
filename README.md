@@ -1,55 +1,76 @@
-# dayuanlog/free-font-skill
+# 精选免费字体库
 
-给 AI 创作准备的精选免费商用字体库。按风格、气质和用途选字，浏览真实字形，再按需取得字体，用于海报、图片、演示稿、文档、网页或视频。
+## **让 Agent 为视频、PPT和海报选用合适的免费商用字体。**
 
-**28 款字体、41 个字重文件、28 张轻量预览，另有 3 个待补文件的资料条目。** 每款字体的使用条件和来源分别记录。
+**做 PPT、海报、图片或动画视频时，一款合适的字体，能让作品更有气质。**
 
-[字体预览与选择页](index.html) · [Skill 使用入口](free-font-skill/SKILL.md) · [字体图鉴](free-font-skill/README.md#字体图鉴) · [字体目录](free-font-skill/references/字体目录.md) · [来源与许可](free-font-skill/THIRD_PARTY_NOTICES.md)
+**我们精选了一批免费可商用的中文字体，整理好字形预览、风格、用途和授权来源，让你的 Agent 根据创作需求选字，按需获取，并用到作品里。**
+
+[查看全部字体预览](free-font-skill/README.md#字体图鉴) · [字体预览与选择页](free-font-skill/index.html) · [复制给 Agent](#复制给-agent) · [Skill 使用说明](free-font-skill/SKILL.md)
+
+## 精选字体预览
+
+| 字体与预览 | 字体与预览 |
+|---|---|
+| **[思源黑体](free-font-skill/references/fonts/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.md)**<br>清晰中性，适合 PPT、正文和字幕<br><br>[<img src="free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp" alt="思源黑体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E9%BB%91%E4%BD%93.webp) | **[思源宋体](free-font-skill/references/fonts/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.md)**<br>典雅稳重，适合文化海报、文章和演示稿<br><br>[<img src="free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp" alt="思源宋体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E6%80%9D%E6%BA%90%E5%AE%8B%E4%BD%93.webp) |
+| **[漓雨手书](free-font-skill/references/fonts/LiyuShoushu.md)**<br>自然毛笔风格，适合文化标题和贺卡<br><br>[<img src="free-font-skill/assets/previews/LiyuShoushu.webp" alt="漓雨手书默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/LiyuShoushu.webp) | **[寒蝉全圆体](free-font-skill/references/fonts/%E5%AF%92%E8%9D%89%E5%85%A8%E5%9C%86%E4%BD%93.md)**<br>温和圆润，适合生活内容和界面短句<br><br>[<img src="free-font-skill/assets/previews/ChillRoundFRegular.webp" alt="寒蝉全圆体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/ChillRoundFRegular.webp) |
+| **[典迹悦动](free-font-skill/references/fonts/MonuYueDong-Bd2.md)**<br>力量与动感，适合赛事、促销和封面标题<br><br>[<img src="free-font-skill/assets/previews/MonuYueDong-Bd2.webp" alt="典迹悦动默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/MonuYueDong-Bd2.webp) | **[字制区喜脉体](free-font-skill/references/fonts/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.md)**<br>喜悦与潮流感，适合活动海报和品牌强调字<br><br>[<img src="free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp" alt="字制区喜脉体默认字重的深浅组合预览" width="480">](free-font-skill/assets/previews/%E5%AD%97%E5%88%B6%E5%8C%BA%E5%96%9C%E8%84%89%E4%BD%93.webp) |
+
+[查看全部 28 款字体与预览 →](free-font-skill/README.md#字体图鉴)
+
+想自己挑选？下载项目后打开 [字体预览与选择页](free-font-skill/index.html)，可以搜索、按风格筛选、选择字重和多选，再把结果复制给 Agent。同一系列只展示一张默认字重预览，实际获取按所选字重执行。在 GitHub 文件页点击 HTML 会看到源码；下载后双击 `free-font-skill/index.html` 即可使用，也可以让 Agent 帮你打开。
+
+## 复制给 Agent
+
+把下面这段提示词复制到正在创作的对话中，让 Agent 读取 Skill，再结合你的需求使用字体：
+
+```text
+请读取并使用这个免费商用字体 Skill，帮助我完成当前创作：
+https://github.com/dayuanlog/free-font-skill/blob/main/free-font-skill/SKILL.md
+
+根据我的主题、风格和用途，选择合适的字体。如果我想自己挑选，请准备并打开字体预览页，让我选择。
+确定后，只获取需要的字体和字重，保留随附许可，并将字体用于当前作品。
+```
+
+也可以附上具体需求，例如：“为这份科技主题 PPT 选择清晰的标题和正文字体”“为这张文化海报选择有毛笔笔触的标题字”或“为这段动画视频选择温和、易读的字幕字体”。
+
+## 安装与使用
+
+项目由同级的技能目录和字体资源目录组成，可根据你的 Agent 环境选择安装方式：
+
+- **使用完整项目**：下载或克隆仓库，把 `free-font-skill/` 作为 Skill 使用，保留同级 `font-resources/`。脚本优先复用已有资源，无需重复下载。
+- **只安装 Skill**：把 `free-font-skill/` 安装到 Agent 支持的技能目录，或将其轻量技能 ZIP 上传到技能商店。选定字体后，脚本按索引从本仓库按需获取一个字重及随附许可，缓存保存在技能目录之外。
+
+技能包只包含说明、索引、脚本、选字页面和轻量预览，不包含字体二进制、完整许可附件或开发资料。仅明确允许再分发的原字体进入仓库资源区，其他字体保留预览、说明和原发布入口，也可使用用户已有的文件。
+
+命令相对已安装的 Skill 目录执行，Python 3.9 及以上，无第三方运行依赖：
+
+```text
+python scripts/open_preview.py
+python scripts/list_fonts.py --query 思源 --variants
+python scripts/fetch_font.py source-han-sans-cn --weight 700 --json
+```
+
+未指定字重时使用该系列的默认字重；例如思源黑体和思源宋体默认均为 Regular 400，各提供 7 个字重。`FONT_CACHE` 可指定持久缓存目录，`FONT_MIRROR` 可替换仓库根资源地址，镜像需保留相同的 `font-resources/` 路径。
 
 ## 项目结构
 
 ```text
-free-font-skill/             可独立安装到 Agent 的轻量技能
-  SKILL.md
-  index.html                搜索、浏览、选字重与多选
+free-font-skill/             可独立安装的轻量技能
+  SKILL.md                  Agent 使用入口
+  index.html                搜索、筛选、选择字重与多选
   references/               字体数据、选型指南、来源与授权摘要
-  scripts/                  查询、获取单个字重、打开预览
+  scripts/                  查询、按需获取、打开预览
   assets/                   轻量预览图与页面代码
-font-resources/              技能引用的字体资源，与技能同级
-  fonts/                    可再分发的原字体；系列可保留子目录
-    思源黑体/                7 个 OTF 与原 LICENSE.txt
-    思源宋体/                7 个 OTF 与原 LICENSE.txt
-  licenses/                 其他字体的许可全文和作者声明
+font-resources/              与技能同级的字体资源
+  fonts/                    可再分发原字体，系列可保留子目录
+  licenses/                 完整许可、版权及作者声明附件
 ```
 
-## 两种使用方式
+另有 3 个已整理资料、待补文件的条目，见[完整字体目录](free-font-skill/references/字体目录.md)。
 
-**下载完整仓库**：将 `free-font-skill/` 作为 Skill 使用，保留同级 `font-resources/`。脚本优先复用本地字体资源，无需再次下载。
+## 字体来源与许可
 
-**只安装 Skill**：把 `free-font-skill/` 上传到 Agent 技能商店，或安装其轻量 ZIP。选定字体后，脚本按索引从本仓库的 `main/font-resources/` 下载所需的一个字重，并同时获取随附许可；缓存保存到技能目录外。技能 ZIP 不含字体、完整许可附件或开发资料。
+每款字体分别记录原作者、发布出处、许可或商用声明。商业设计、修改、嵌入和字体文件再分发的条件，请查看对应字体说明和原始许可。
 
-仅明确允许再分发的字体进入仓库资源区。其他字体仍保留风格、预览、使用说明和原发布入口，由 Agent 按返回页面获取，也可复用用户已有文件。没有本库镜像不等于不能用于商业设计。
-
-## 浏览和使用
-
-> 使用 free-font-skill，打开字体预览页，让我为这张海报选择字体。选好后按所选字重准备字体，接入当前项目。
-
-下载后双击 [选字页面](free-font-skill/index.html)，可搜索、筛选、选择字重、多选、复制给 AI 或导出 JSON。同一系列只展示一张默认字重预览，下载按实际所选字重执行。GitHub 文件页中的 HTML 为源码，可在本地打开或使用静态网站托管。
-
-命令相对已安装 Skill 的目录执行，Python 3.9 及以上，无第三方运行依赖：
-
-```text
-python scripts/list_fonts.py --query 思源 --variants
-python scripts/fetch_font.py source-han-sans-cn --weight 700 --json
-python scripts/fetch_font.py source-han-serif-cn --json
-```
-
-思源黑体默认 Regular 400，可选 250、300、350、400、500、700、900；思源宋体默认 Regular 400，可选 250、300、400、500、600、700、900。各有一张深浅组合预览。
-
-`FONT_CACHE` 可覆盖缓存目录，`FONT_MIRROR` 可覆盖仓库根资源地址，镜像应保留 `font-resources/` 的相同目录。中文及文件名中的 `#` 自动编码。
-
-资源地址按本项目 `dayuanlog/free-font-skill` 配置；**首次提交并推送 main 后远端下载才会生效**。发布前可使用完整项目中的本地资源。
-
-## 许可
-
-自有代码与文档采用 [MIT](LICENSE)。字体各自遵循其许可证或作者声明；商业设计、修改、嵌入和文件再分发分别查看对应说明，详见[第三方字体与资源](THIRD_PARTY_NOTICES.md)。
+自有代码与文档采用 [MIT](LICENSE)，各字体遵循其各自许可。详见[第三方字体与资源](THIRD_PARTY_NOTICES.md)。
