@@ -24,6 +24,11 @@ def find_font(identifier, weight=None):
             return data, family
         if weight is not None:
             matches = [v for v in variants if str(v['weight']) == str(weight) or v['style'].casefold() == str(weight).casefold()]
+            if not matches:
+                for variant in variants:
+                    axis=next((a for a in variant.get('variable_axes',[]) if a['tag']=='wght'),None)
+                    if axis and str(weight).replace('.','',1).isdigit() and axis['min']<=float(weight)<=axis['max']:
+                        matches.append({**variant,'weight':float(weight)})
             if len(matches) != 1:
                 raise ValueError('本系列没有该字重：' + str(weight))
             chosen = matches[0]
@@ -100,7 +105,7 @@ def validate_font(path, font):
         if b'OS/2' in tables and font.get('weight') is not None:
             stream.seek(tables[b'OS/2'][0] + 4)
             weight = struct.unpack('>H', stream.read(2))[0]
-            if weight != font['weight']:
+            if weight != font.get('metadata_weight',font['weight']):
                 raise ValueError('字体字重与登记条目不同。')
     return path
 

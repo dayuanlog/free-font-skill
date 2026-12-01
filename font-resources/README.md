@@ -1,8 +1,10 @@
 # 字体资源
 
-本目录与 free-font-skill/ 技能目录同级，保存已收录的 31 款字体、44 个字重文件，以及对应的完整许可和声明资料。
+目录规则：单个字体文件直接放在 fonts/ 下，相关许可和声明放在 licenses/ 下；多字重或多格式系列才保留子目录。现有英文字体分组继续保留。
 
-- fonts/：全部 44 个原字体文件。两个思源系列分别保留各自的 7 个 OTF 与 LICENSE.txt；英文字体保留 Birthstone、Style Script、Sekuya 的原 TTF 与随附 OFL。
+本目录与 free-font-skill/ 技能目录同级，保存已收录的 78 款字体、104 个字重主文件，以及对应的完整许可和声明资料。
+
+- fonts/：全部 107 个原字体文件。两个思源系列分别保留各自的 7 个 OTF；英文字体目录保留 Birthstone、Style Script、Sekuya 的原 TTF。所有许可和说明附件统一放在 licenses/。
 - licenses/：其他字体的许可全文、版权记录和作者声明附件。
 
 完整仓库用户直接复用本目录。只安装 Skill 的用户按 fonts.json 的实际 GitHub 路径取得所选字体和字重，保存到独立缓存，不下载整库，也不需要每款一个 ZIP。

@@ -11,27 +11,64 @@
 /font-resources/licenses/**
 !/font-resources/fonts/
 !/font-resources/licenses/
+!/font-resources/fonts/寒蝉锦书宋 Pro/
 !/font-resources/fonts/思源宋体/
 !/font-resources/fonts/思源黑体/
+!/font-resources/fonts/白无常可可体/
 !/font-resources/fonts/英文字体/
+!/font-resources/fonts/阿里健康体 2.0 中文/
+!/font-resources/fonts/阿里妈妈东方大楷/
+!/font-resources/fonts/霞鹜文楷/
+!/font-resources/fonts/霞鹜文楷 GB/
+!/font-resources/fonts/霞鹜文楷等宽/
+!/font-resources/fonts/霞鹜文楷等宽 GB/
 !/font-resources/fonts/851 GBai 马克笔体.ttf
+!/font-resources/fonts/Aa剑豪体.ttf
+!/font-resources/fonts/Aa厚底黑.ttf
+!/font-resources/fonts/AlimamaFangYuanTiVF-Thin.ttf
+!/font-resources/fonts/AlimamaShuHeiTi-Bold.ttf
+!/font-resources/fonts/CKTKingkong.ttf
 !/font-resources/fonts/CheeseFoamOolongSong-Bold.ttf
 !/font-resources/fonts/ChildFunSans.ttf
 !/font-resources/fonts/ChillRoundFBold.ttf
 !/font-resources/fonts/ChillRoundFRegular.ttf
+!/font-resources/fonts/DingTalk JinBuTi.ttf
+!/font-resources/fonts/DingTalk Sans.ttf
+!/font-resources/fonts/DouyinSansBold.otf
+!/font-resources/fonts/Dymon-ShouXieTi.otf
 !/font-resources/fonts/KaitouYokokuGothic.ttf
 !/font-resources/fonts/LiyuShoushu.ttf
+!/font-resources/fonts/LogoSCUnboundedSans.ttf
+!/font-resources/fonts/MaokenAssortedSans.ttf
 !/font-resources/fonts/MonuYueDong-Bd2.ttf
+!/font-resources/fonts/PF频凡胡涂体 PFanHuTuTi 0.680.ttf
 !/font-resources/fonts/QingFengShouShu-Regular.ttf
+!/font-resources/fonts/SmileySans-Oblique.ttf
+!/font-resources/fonts/TaoBaoMaiCaiTi-Regular.ttf
+!/font-resources/fonts/XuanZongTi-v0.1.otf
+!/font-resources/fonts/kuaikanshijieti20231213.ttf
+!/font-resources/fonts/slideyouran-Regular.ttf
 !/font-resources/fonts/万事全兴体.ttf
+!/font-resources/fonts/三极行楷简体-粗.ttf
+!/font-resources/fonts/也字工厂小石头.ttf
 !/font-resources/fonts/乡立方黑体.ttf
 !/font-resources/fonts/今年也要加油鸭.ttf
+!/font-resources/fonts/优设标题圆.otf
+!/font-resources/fonts/优设标题黑.ttf
+!/font-resources/fonts/优设鲨鱼菲特健康体.ttf
 !/font-resources/fonts/卓特悦动黑.ttf
 !/font-resources/fonts/卓特自由体.ttf
+!/font-resources/fonts/南西初夏宋-简繁.ttf
 !/font-resources/fonts/南西油墨宋.ttf
 !/font-resources/fonts/字制区喜脉体.ttf
+!/font-resources/fonts/字制区喜脉喜欢体.ttf
 !/font-resources/fonts/字库江湖古风体.ttf
-!/font-resources/fonts/思源宋体/LICENSE.txt
+!/font-resources/fonts/字魂扁桃体.ttf
+!/font-resources/fonts/寒蝉锦书宋 Pro/ChillJinshuSongPro_Italic.otf
+!/font-resources/fonts/寒蝉锦书宋 Pro/ChillJinshuSongPro_Regular.otf
+!/font-resources/fonts/寒蝉锦书宋 Pro/ChillJinshuSongPro_Soft.otf
+!/font-resources/fonts/平方赖江湖飞扬体.ttf
+!/font-resources/fonts/庞门正道粗书体6.0.ttf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-Bold.otf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-ExtraLight.otf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-Heavy.otf
@@ -39,7 +76,6 @@
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-Medium.otf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-Regular.otf
 !/font-resources/fonts/思源宋体/SourceHanSerifCN-SemiBold.otf
-!/font-resources/fonts/思源黑体/LICENSE.txt
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Bold#1.otf
 !/font-resources/fonts/思源黑体/SourceHanSansCN-ExtraLight#1.otf
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Heavy#1.otf
@@ -48,32 +84,96 @@
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Normal#1.otf
 !/font-resources/fonts/思源黑体/SourceHanSansCN-Regular#1.otf
 !/font-resources/fonts/摇醒青年黑1.0-Regular.ttf
+!/font-resources/fonts/文心喜乐体.ttf
 !/font-resources/fonts/文道潮黑.ttf
+!/font-resources/fonts/斗鱼追光体2.0.ttf
 !/font-resources/fonts/朝华标题A1.001.ttf
 !/font-resources/fonts/朝華標題B.ttf
 !/font-resources/fonts/武汉英雄体.ttf
+!/font-resources/fonts/汇文明朝体汇文明朝体.ttf
 !/font-resources/fonts/江城解星体V1.3.ttf
+!/font-resources/fonts/江西拙楷2.0.ttf
 !/font-resources/fonts/法华文楷标准版.ttf
 !/font-resources/fonts/演示佛系体.ttf
+!/font-resources/fonts/猫啃珠圆体 MaokenZhuyuanTi.ttf
+!/font-resources/fonts/猫啃网故障黑.otf
+!/font-resources/fonts/猫啃网风雅宋.ttf
+!/font-resources/fonts/猴尊宋体.ttf
 !/font-resources/fonts/瑞美加张清平硬笔行书.ttf
-!/font-resources/fonts/英文字体/Birthstone-Regular-OFL.txt
+!/font-resources/fonts/白无常可可体/白无常可可体常规.ttf
+!/font-resources/fonts/白无常可可体/白无常可可体粗.ttf
+!/font-resources/fonts/白无常可可体/白无常可可体细.ttf
+!/font-resources/fonts/美呗嘿嘿体（全字库）.ttf
 !/font-resources/fonts/英文字体/Birthstone-Regular.ttf
-!/font-resources/fonts/英文字体/Sekuya-Regular-OFL.txt
 !/font-resources/fonts/英文字体/Sekuya-Regular.ttf
-!/font-resources/fonts/英文字体/StyleScript-Regular-OFL.txt
 !/font-resources/fonts/英文字体/StyleScript-Regular.ttf
+!/font-resources/fonts/荆南波波黑-Bold.ttf
+!/font-resources/fonts/荆南麦圆体.otf
+!/font-resources/fonts/钟齐志莽行书.ttf
+!/font-resources/fonts/阿里健康体 2.0 中文/AlibabaHealthFont2.0CN-45R.ttf
+!/font-resources/fonts/阿里健康体 2.0 中文/AlibabaHealthFont2.0CN-85B.ttf
+!/font-resources/fonts/阿里妈妈东方大楷/AlimamaDongFangDaKai-Regular.otf
+!/font-resources/fonts/阿里妈妈东方大楷/AlimamaDongFangDaKai-Regular.ttf
+!/font-resources/fonts/阿里妈妈东方大楷/AlimamaDongFangDaKai-Regular.woff
+!/font-resources/fonts/阿里妈妈东方大楷/AlimamaDongFangDaKai-Regular.woff2
 !/font-resources/fonts/阿里妈妈刀隶体.ttf
+!/font-resources/fonts/霞鹜文楷 GB/LXGWWenKaiGB-Light.ttf
+!/font-resources/fonts/霞鹜文楷 GB/LXGWWenKaiGB-Medium.ttf
+!/font-resources/fonts/霞鹜文楷 GB/LXGWWenKaiGB-Regular.ttf
+!/font-resources/fonts/霞鹜文楷/LXGWWenKai-Light.ttf
+!/font-resources/fonts/霞鹜文楷/LXGWWenKai-Medium.ttf
+!/font-resources/fonts/霞鹜文楷/LXGWWenKai-Regular.ttf
+!/font-resources/fonts/霞鹜文楷等宽 GB/LXGWWenKaiMonoGB-Light.ttf
+!/font-resources/fonts/霞鹜文楷等宽 GB/LXGWWenKaiMonoGB-Medium.ttf
+!/font-resources/fonts/霞鹜文楷等宽 GB/LXGWWenKaiMonoGB-Regular.ttf
+!/font-resources/fonts/霞鹜文楷等宽/LXGWWenKaiMono-Light.ttf
+!/font-resources/fonts/霞鹜文楷等宽/LXGWWenKaiMono-Medium.ttf
+!/font-resources/fonts/霞鹜文楷等宽/LXGWWenKaiMono-Regular.ttf
+!/font-resources/licenses/Aa剑豪体-免费商用说明.PDF
+!/font-resources/licenses/Aa厚底黑-免费商用说明.PDF
+!/font-resources/licenses/AlimamaDongFangDaKai-INSTRUCTION.txt
+!/font-resources/licenses/AlimamaDongFangDaKai-LICENSE.txt
+!/font-resources/licenses/AlimamaFangYuanTiVF-法律声明.png
+!/font-resources/licenses/AlimamaShuHeiTi-LICENSE.txt
+!/font-resources/licenses/Birthstone-Regular-OFL.txt
 !/font-resources/licenses/CheeseFoamOolongSong-Bold-OFL.txt
 !/font-resources/licenses/ChildFunSans-OFL.txt
 !/font-resources/licenses/ChillRound-LICENSE.txt
+!/font-resources/licenses/DingTalk-钉钉进步体法律声明.pdf
+!/font-resources/licenses/Dymon-ShouXieTi-LICENSE.txt
 !/font-resources/licenses/KaitouYokokuGothic-OFL.txt
+!/font-resources/licenses/LXGWWenKaiGB-OFL.txt
+!/font-resources/licenses/LXGWWenKaiMono-OFL.txt
 !/font-resources/licenses/LiyuShoushu-OFL.txt
+!/font-resources/licenses/LogoSCUnboundedSans-OFL.txt
+!/font-resources/licenses/LogoSCUnboundedSans-OFL_ZHS.txt
+!/font-resources/licenses/MaokenAssortedSans-OFL-FAQ.txt
 !/font-resources/licenses/MonuYueDong-Bd2-OFL.txt
+!/font-resources/licenses/Sekuya-Regular-OFL.txt
+!/font-resources/licenses/StyleScript-Regular-OFL.txt
+!/font-resources/licenses/XuanZongTi-LICENSE.txt
+!/font-resources/licenses/chill-jinshu-song-pro-OFL.txt
+!/font-resources/licenses/douyin-sans-OFL.txt
+!/font-resources/licenses/houzun-song-OFL.txt
+!/font-resources/licenses/jingnan-bobo-OFL.txt
+!/font-resources/licenses/kuaikanshijieti-快看世界体字库法律声明.docx
+!/font-resources/licenses/maoken-assorted-sans-COPYRIGHT-OFL.txt
+!/font-resources/licenses/nanxi-chuxia-OFL.txt
+!/font-resources/licenses/smiley-sans-OFL.txt
+!/font-resources/licenses/zihun-biantao-OFL.txt
 !/font-resources/licenses/卓特悦动黑-OFL.txt
 !/font-resources/licenses/卓特自由体-OFL.txt
 !/font-resources/licenses/字库江湖古风体-字库星球版权说明.txt
+!/font-resources/licenses/思源宋体-LICENSE.txt
+!/font-resources/licenses/思源黑体-LICENSE.txt
 !/font-resources/licenses/摇醒青年黑字体免费商用声明.pdf
 !/font-resources/licenses/江城解星体V1.3-OFL.txt
+!/font-resources/licenses/猫啃珠圆体-OFL.txt
+!/font-resources/licenses/猫啃珠圆体-OFL_ZHS.txt
+!/font-resources/licenses/猫啃网故障黑-OFL.txt
+!/font-resources/licenses/猫啃网风雅宋-License.txt
+!/font-resources/licenses/荆南麦圆体-OFL.txt
+!/font-resources/licenses/钟齐志莽行书-OFL.txt
 !/font-resources/licenses/阿里妈妈刀隶体-授权说明.png
 __pycache__/
 *.py[cod]

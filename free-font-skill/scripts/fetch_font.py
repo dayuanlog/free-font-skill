@@ -131,7 +131,8 @@ def fetch(identifier, local_file=None, offline=False, weight=None):
             "path": str(target.resolve()), "weight": font["weight"], "style": font["style"],
             "version": font["version"], "source": origin, "license_files": license_files,
             "document": font["document"], "license_type": font["license"]["type"],
-            "license_summary": font["license"]["summary"]}
+            "license_summary": font["license"]["summary"],
+            "variation_settings": {axis['tag']:(font['weight'] if axis['tag']=='wght' else axis['default']) for axis in font.get('variable_axes',[])}}
 
 
 def main():

@@ -35,7 +35,7 @@ SIL Open Font License 1.1。已核对随附 OFL、官方许可与当前字体内
 
 - [作者项目](https://github.com/googlefonts/birthstone)
 - [官方许可](https://github.com/google/fonts/blob/main/ofl/birthstone/OFL.txt)
-- [随附 OFL 全文](https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/fonts/%E8%8B%B1%E6%96%87%E5%AD%97%E4%BD%93/Birthstone-Regular-OFL.txt)
+- [随附 OFL 全文](https://raw.githubusercontent.com/dayuanlog/free-font-skill/main/font-resources/licenses/Birthstone-Regular-OFL.txt)
 - [猫啃收录页](https://www.maoken.com/english/29149.html)
 
 字体内部版权：Copyright 2019 The Birthstone Project Authors (https://github.com/googlefonts/birthstone)
